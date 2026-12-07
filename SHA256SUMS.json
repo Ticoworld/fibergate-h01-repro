@@ -1,0 +1,23 @@
+{
+  ".gitignore": "416c368351d655294bc29cfb669584917dfdbdc1f6166378117900ce07135c08",
+  "ADAPTATIONS.md": "fd1705ecb320f7f82878632731aa794b7ffa349ab00b6aa6b34b1b1ac211af4b",
+  "PROVENANCE.json": "7dd04cba5b5d3df7dac00b0cb7bfeb72b3fed54a5bfa5cf28c9e4827f050cf70",
+  "README.md": "b08ae1cbf4f527f008520bc80de9381669bf2c57da5ee758f2cb8f2061c76106",
+  "run.cjs": "3aa995dcaae3d90b76b71a10c13aaab802ce482befa690317c56c9d654125dd3",
+  "samples/original-observations.redacted.json": "f2a8a15b4a44734a174271078b19efd17c293d9cd3dbeb90a2a2e43006f181d9",
+  "scripts/experiments.cjs": "d13e7bf6237b60f97250d1399f0c2a52066ec9211eb0ada3c93bbde23b04b427",
+  "scripts/terms-discriminator.cjs": "c2344686d62e16e8e9fd12d515e8303d7a671da30fa28cb20ca7efd8f7e790d9",
+  "test/offline.test.cjs": "fe6b2d3fee3bfc707f079bd8d364a0ee6f664b5e9abe8047aef7d30edc908778",
+  "vendor/noble-hashes/_blake.js": "1571ea487d80242d4aa8250eaa3b7ef91b684396653b9d0e373a1e6f95109aee",
+  "vendor/noble-hashes/_md.js": "4eaf0ae8f8191c50acdab7c3de7f335bf24845e4b562bdbc3e9f61cb7a873831",
+  "vendor/noble-hashes/_u64.js": "9b109bb57c0d8852bda12136f0f588ffea2a1a3c0f4241bdbb3727cd449976ae",
+  "vendor/noble-hashes/blake2.js": "5021aa2e1d36030dec48489556a6f5b229edfdd01b027db3084935cf537620c8",
+  "vendor/noble-hashes/blake2b.js": "769a5b556cfce22010c582d633aecb16f032f4a6f7a6c2284c14a683f31a151c",
+  "vendor/noble-hashes/crypto.js": "c5ee6d6553e69ba96f9a2a7f70e677bf69a6e2d52849a892e67b2e547dc96b28",
+  "vendor/noble-hashes/cryptoNode.js": "7d96258d2ff9da048ceb1fe88fb68172c5f952e461dda65fd08f30e20b5416ae",
+  "vendor/noble-hashes/LICENSE": "4f221aee6e072336700c408c68ab3b96a3fc09f6aebe6f48f1bd99e5ef13faec",
+  "vendor/noble-hashes/package.json": "7c4657c5e616c22cefa2691cc30670824a639dc71d97bf83925be2d239dc60e3",
+  "vendor/noble-hashes/utils.js": "7edf19720c345e1cb76e8d3a9306f3344457d4e03576bbb0b3e1ffd0a42d0d30",
+  "verify.cjs": "104d074ce97bda912d863f384231360eeed4bcec66dcb1579f0532b70f9a9134",
+  "LICENSE": "f86dcf6c69e56391bb06ac220fec07f00e5a9f1662df0f0f6686382fe45dad2a"
+}

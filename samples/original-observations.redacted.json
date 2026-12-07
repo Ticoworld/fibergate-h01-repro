@@ -1,0 +1,119 @@
+{
+  "label": "REDACTED DERIVATION OF ORIGINAL 2026-10-16 RUN; not a new run",
+  "limits": [
+    "invoice-only unsigned fnn",
+    "no gateway PostgreSQL",
+    "no actual payment or settlement"
+  ],
+  "A": {
+    "signature": null,
+    "exactAddressUnchanged": true,
+    "fullInvoiceUnchanged": true,
+    "createdAddressSha256": "9705b25a2fb8a38ea13752411fde9bf89b2befabca02673cf95ff54e10b35d3c",
+    "afterRestartAddressSha256": "9705b25a2fb8a38ea13752411fde9bf89b2befabca02673cf95ff54e10b35d3c",
+    "pidChanged": true,
+    "startTimestampChanged": true,
+    "status": "Open"
+  },
+  "B1": {
+    "error": {
+      "code": -32000,
+      "message": "invoice already exists"
+    }
+  },
+  "B2": {
+    "requestsPerRound": 4,
+    "rounds": 12,
+    "successesByRound": [
+      1,
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      2,
+      1
+    ],
+    "multipleSuccessRounds": 6,
+    "createInvocations": 48
+  },
+  "terms": {
+    "createInvocations": 8,
+    "rounds": [
+      {
+        "zeroBasedRound": 0,
+        "successes": 1,
+        "distinctAddresses": 1,
+        "acceptedDescriptions": [
+          "WO01B B2 discriminator round 0 caller 0"
+        ],
+        "successfulAddressSha256": [
+          "7b8bc93ee9fc0fd2e543d560501be4a02a75c71388bb7b3277c8184454114796"
+        ],
+        "storedAddressSha256": "7b8bc93ee9fc0fd2e543d560501be4a02a75c71388bb7b3277c8184454114796"
+      },
+      {
+        "zeroBasedRound": 1,
+        "successes": 2,
+        "distinctAddresses": 2,
+        "acceptedDescriptions": [
+          "WO01B B2 discriminator round 1 caller 2",
+          "WO01B B2 discriminator round 1 caller 3"
+        ],
+        "successfulAddressSha256": [
+          "f979f6cb16ad40640bcf3b4ad280a8afe06f39584c5164f55ac28330be32917a",
+          "bd0fd5477ee65e3d13e63ff5800c793a00d3e19ad8af76b7d97b45c5d11e1257"
+        ],
+        "storedAddressSha256": "bd0fd5477ee65e3d13e63ff5800c793a00d3e19ad8af76b7d97b45c5d11e1257"
+      }
+    ]
+  },
+  "C": {
+    "callerError": "ECONNRESET",
+    "forwardedCreates": 1,
+    "recoveredExactOriginal": true,
+    "upstreamAddressSha256": "085d27548a31bd14e9b4655842e0b6d93762f377a41674e12fdf792049f34c00",
+    "recoveredAddressSha256": "085d27548a31bd14e9b4655842e0b6d93762f377a41674e12fdf792049f34c00"
+  },
+  "C_delayed": {
+    "callerError": "DIAGNOSTIC_TIMEOUT",
+    "originalForwardDelayMs": 600,
+    "earlyLookup": "invoice not found",
+    "laterLookupStatus": "Open",
+    "forwardedCreates": 1,
+    "recoveredExactOriginal": true,
+    "upstreamAddressSha256": "0fe7b571bf433621492263d22c554e5a272f3cb38b9bae13a9eb414e15ec9024",
+    "recoveredAddressSha256": "0fe7b571bf433621492263d22c554e5a272f3cb38b9bae13a9eb414e15ec9024",
+    "originalTimeline": [
+      {
+        "offsetMs": 0,
+        "event": "http_error",
+        "label": "C-delayed-caller"
+      },
+      {
+        "offsetMs": 289,
+        "event": "fresh_process_get",
+        "label": "C-delayed-early"
+      },
+      {
+        "offsetMs": 557,
+        "event": "http_send",
+        "label": "C-delayed-proxy-upstream"
+      },
+      {
+        "offsetMs": 783,
+        "event": "fresh_process_get",
+        "label": "C-delayed-recovery"
+      }
+    ]
+  },
+  "callAccounting": {
+    "primary": 53,
+    "supplementaryTerms": 8,
+    "total": 61
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "originalRun": "2026-10-16",
+  "originalArtifacts": {
+    "WO01B_diagnostics/experiments.cjs": "e7d1721702f21ab3916ae619cb85375a09d437e9ebfe0e0b7a08cb38ae7fa6c4",
+    "WO01B_diagnostics/terms-discriminator.cjs": "5bdf74f3756d384e5a55dbdc41353ef07069950d4205fb1a1a635cc4ded73d95",
+    "WO01B_diagnostics/results.json": "f8a016809dcd5df5b04489fc24cb74633ed491cfdaf58d222be3d134a775e1d6",
+    "WO01B_diagnostics/terms-results.json": "f1d165b0d1ab10d5dd00915170e5043a314ad9f1a2538c790df71a84981f4c36",
+    "WO01B_diagnostics/rpc-trace.jsonl": "cad3f687150d3206098ef419d2dedf64adbde3d0856a7b3841e0e79178c16029",
+    "WO01B_diagnostics/terms-trace.jsonl": "0872fa7ff68600a851412839fd630029b3c662204967ceff887fffdeff6ca306",
+    "WO01B_diagnostics/setup.cjs": "2c17a5a5439454479f8cca95531d0d9b9b9758b96cce5fa202f4cd0a0c55d0f8",
+    "WO01B_diagnostics/cleanup.cjs": "d413252a25d55d551b3cff65d98a1f87a25d5ed2fb3e1fabd7a2b46167a5d929"
+  },
+  "vendoredDependency": {
+    "name": "@noble/hashes",
+    "version": "1.8.0",
+    "registryIntegrity": "sha512-jCs9ldd7NwzpgXDIf6P3+NrHh9/sD6CQdxHyjQI+h/6rDNo88ypBxxz45UDuZHz9r3tNz7N/VInSVoVdtXEI4A==",
+    "includedFiles": [
+      "LICENSE",
+      "_blake.js",
+      "_md.js",
+      "_u64.js",
+      "blake2.js",
+      "blake2b.js",
+      "crypto.js",
+      "cryptoNode.js",
+      "package.json",
+      "utils.js"
+    ],
+    "license": "MIT"
+  },
+  "adaptationsNotRerunAgainstFiber": false,
+  "portableVerification": {
+    "date": "2026-12-07",
+    "environment": "Docker Desktop Linux amd64, pinned image",
+    "fullRun": "A, B1, B2, C and delayed passed; terms discriminator completed with no differing representation in this run",
+    "separateTermsRun": "two distinct representations observed in round 2; race is timing-dependent",
+    "cleanup": "owned container, network and volume removed",
+    "settlementTested": false
+  }
+}
