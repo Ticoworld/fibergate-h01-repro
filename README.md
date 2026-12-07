@@ -91,8 +91,8 @@ No network-wide stop, compose down, prune or image removal is used.
 | `loss` | Proxy forwards once and drops the returned response; client gets reset; fresh-process lookup by the pre-retained hash recovers the exact original. | 1 |
 | `restart` | Exact encoded invoice and full structured invoice recovered after restarting only this run's container with its same fresh store. | 1 |
 | `duplicate` | Identical sequential preimage/terms: second create returns `invoice already exists`; stored result unchanged. | 2 |
-| `matching` | 12 rounds Ã— 4 overlapping requests. Original: six rounds had 2 successes, six had 1. Frequency is not a contract; matching successes had equal encoded addresses in the original run. | 48 |
-| `terms` | Up to 4 rounds Ã— 4 callers with one preimage but distinct descriptions. Stop on differing successful encoded addresses; original observed it in the second round. | 16 |
+| `matching` | 12 rounds × 4 overlapping requests. Original: six rounds had 2 successes, six had 1. Frequency is not a contract; matching successes had equal encoded addresses in the original run. | 48 |
+| `terms` | Up to 4 rounds × 4 callers with one preimage but distinct descriptions. Stop on differing successful encoded addresses; original observed it in the second round. | 16 |
 | `all` | Primary cases then terms discriminator; original was 53 primary + 8 follow-up = 61 creates. A new full run can use up to 69. | 69 |
 
 Concurrency observations are timing-dependent. No multiple-success result on a
