@@ -2,7 +2,7 @@
 
 The original 16 October artifacts remain untouched. Their SHA-256 values are in
 `PROVENANCE.json`; the original recorded manifest was checked for those files.
-The scripts here are newly adapted and have **not** been rerun against Fiber Node.
+The adapted scripts were rerun against the pinned invoice-only Fiber Node in December; those results are distinct from the original October evidence.
 
 | Area | Original | Packaged adaptation / reason |
 | --- | --- | --- |
@@ -30,4 +30,4 @@ included.
 
 Recognize Docker network-not-found diagnostics during ownership checks. Refresh the loopback published port after restarting a container and before each experiment script, since Docker may reassign an ephemeral port. The original evidence and original bundle are unchanged. The full real-node run completed on Docker Desktop; race outcomes vary. No payment or settlement was tested.
 
-The portable JavaScript was formatted for review after verification; behavior was not deliberately changed by formatting. Re-run verification and real-node tests on the published source.
+The portable JavaScript was formatted for review, then the full real-node run was repeated. The manifest verifies the reviewed source bytes.

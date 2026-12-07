@@ -1,6 +1,6 @@
 # FiberGate H01 invoice recovery reproduction
 
-Portable review copy corrected and verified 7 December 2026. Not uploaded or published. The original bundle remains unchanged.
+Portable reproduction corrected and verified 7 December 2026. The original October evidence remains unchanged.
 
 This packages the real-node invoice experiments behind issue #93. The executable
 copies are **portable adaptations**, not the exact files executed on 16 October.
@@ -91,8 +91,8 @@ No network-wide stop, compose down, prune or image removal is used.
 | `loss` | Proxy forwards once and drops the returned response; client gets reset; fresh-process lookup by the pre-retained hash recovers the exact original. | 1 |
 | `restart` | Exact encoded invoice and full structured invoice recovered after restarting only this run's container with its same fresh store. | 1 |
 | `duplicate` | Identical sequential preimage/terms: second create returns `invoice already exists`; stored result unchanged. | 2 |
-| `matching` | 12 rounds × 4 overlapping requests. Original: six rounds had 2 successes, six had 1. Frequency is not a contract; matching successes had equal encoded addresses in the original run. | 48 |
-| `terms` | Up to 4 rounds × 4 callers with one preimage but distinct descriptions. Stop on differing successful encoded addresses; original observed it in the second round. | 16 |
+| `matching` | 12 rounds Ã— 4 overlapping requests. Original: six rounds had 2 successes, six had 1. Frequency is not a contract; matching successes had equal encoded addresses in the original run. | 48 |
+| `terms` | Up to 4 rounds Ã— 4 callers with one preimage but distinct descriptions. Stop on differing successful encoded addresses; original observed it in the second round. | 16 |
 | `all` | Primary cases then terms discriminator; original was 53 primary + 8 follow-up = 61 creates. A new full run can use up to 69. | 69 |
 
 Concurrency observations are timing-dependent. No multiple-success result on a
@@ -131,9 +131,16 @@ identifiers are omitted. It is not a verbatim raw trace or a fresh execution log
 `PROVENANCE.json` identifies original source/data hashes; `SHA256SUMS.json` verifies
 this bundle. Hashes identify bytes; they do not authenticate a third party's run.
 
-Only syntax and the six offline tests were run on these adapted scripts during
-preparation. No new Docker container, image pull, node restart, wallet funding,
-payment, gateway database or settlement test was performed. Signed invoices,
+The original October evidence and the December portable runs are distinct. On
+7 December the corrected harness ran against the pinned, invoice-only Fiber Node
+on Docker Desktop. Restart recovery, sequential duplicate rejection, dropped
+response recovery and delayed forwarding passed. In the formatted-source full
+run, 7 of 12 same-identity concurrency rounds produced multiple successes; the
+four different-terms rounds produced no differing representation. A separate
+portable run observed differing invoice representations under one hash. These
+races are timing-dependent and neither result guarantees a future outcome.
+
+No payments, funded channels or settlement were tested. Signed invoices,
 live-network timing, paid-status reset, power-loss durability, corrupted/restored
 storage and production exploitability remain unverified.
 
